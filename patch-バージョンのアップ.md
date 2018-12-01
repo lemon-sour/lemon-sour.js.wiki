@@ -1,5 +1,3 @@
-## patch バージョンのアップ
-
 ```bash
 $ npm version patch              # <- v1.0.0 からv1.0.1 にアップ
 v1.0.1
