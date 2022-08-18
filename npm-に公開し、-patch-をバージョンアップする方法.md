@@ -2,8 +2,10 @@
 
 ```bash
 $ git tag -a v1.0.0 -m "My first version v1.0.0"
+$ git tag  # tag を確認
 $ git push origin tags/v1.0.0
-$ npm publish ./
+$ npm publish --access=public ./  # --access=public がないと名前付きスコープのモジュールをpublishできない
+
 ```
 
 ## patch のバージョンのアップ
